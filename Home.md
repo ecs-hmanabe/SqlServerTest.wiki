@@ -14,3 +14,5 @@ Welcome to the SqlServerTest wiki!
 [Sheet5](Sheet5)
 ## Githubからクローン取り込む
 [Sheet6](Sheet6)
+## 接続情報を設定ファイルから取得するようにする。
+[Sheet7](Sheet7)
